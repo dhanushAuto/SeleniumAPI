@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" />
+              <option name="updatedContent" value="distributionUrl=https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.8.8/apache-maven-3.8.8-bin.zip&#10;wrapperUrl=https://repo.maven.apache.org/maven2/io/takari/maven-wrapper/0.5.6/maven-wrapper-0.5.6.jar" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/mvnw">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/mvnw" />
+              <option name="updatedContent" value="#!/usr/bin/env sh&#10;set -e&#10;basedir=$(dirname &quot;$0&quot;)&#10;LBLDR=&quot;\&quot;$basedir\&quot;&quot;&#10;WRAPPER_DIR=&quot;$basedir/.mvn/wrapper&quot;&#10;if [ -f &quot;$WRAPPER_DIR/maven-wrapper.jar&quot; ]; then&#10;  java -jar &quot;$WRAPPER_DIR/maven-wrapper.jar&quot; &quot;$@&quot;&#10;  exit $?&#10;fi&#10;echo &quot;Downloading Maven Wrapper...&quot;&#10;mkdir -p &quot;$WRAPPER_DIR&quot;&#10;WRAPPER_URL=&quot;https://repo.maven.apache.org/maven2/io/takari/maven-wrapper/0.5.6/maven-wrapper-0.5.6.jar&quot;&#10;curl -s -f -L &quot;$WRAPPER_URL&quot; -o &quot;$WRAPPER_DIR/maven-wrapper.jar&quot; || {&#10;  echo &quot;Failed to download maven-wrapper.jar&quot; &gt;&amp;2&#10;  exit 1&#10;}&#10;java -jar &quot;$WRAPPER_DIR/maven-wrapper.jar&quot; &quot;$@&quot;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/mvnw.cmd">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/mvnw.cmd" />
+              <option name="updatedContent" value="@echo off&#10;setlocal&#10;set WRAPPER_DIR=.mvn\wrapper&#10;if exist &quot;%WRAPPER_DIR%\maven-wrapper.jar&quot; (&#10;  goto run&#10;)&#10;echo Downloading Maven Wrapper...&#10;powershell -NoProfile -Command &quot;[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $wc = New-Object System.Net.WebClient; $wc.DownloadFile('https://repo.maven.apache.org/maven2/io/takari/maven-wrapper/0.5.6/maven-wrapper-0.5.6.jar', '%WRAPPER_DIR%\\maven-wrapper.jar')&quot;&#10;:run&#10;java -jar &quot;%WRAPPER_DIR%\maven-wrapper.jar&quot; %*&#10;endlocal&#10;&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

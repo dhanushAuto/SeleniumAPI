@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Selenium API Test Suite" parallel="false" thread-count="1" verbose="2">
+
+    <parameter name="config.file" value="src/test/resources/config.properties" />
+
+    <test name="User Records API Tests">
+        <parameter name="environment" value="dev" />
+        <parameter name="api.base.url" value="https://reqres.in" />
+        <parameter name="timeout.seconds" value="10" />
+
+        <classes>
+            <class name="runner.RunCucumberTest" />
+        </classes>
+    </test>
+
+    <!-- Test listeners for reporting and logging -->
+    <listeners>
+        <!-- TestNG built-in reporters -->
+        <listener class-name="org.testng.reporters.JUnitReportReporter" />
+        <listener class-name="org.testng.reporters.XMLReporter" />
+        <!-- Custom project listeners -->
+        <listener class-name="listeners.TestListener" />
+    </listeners>
+
+</suite>

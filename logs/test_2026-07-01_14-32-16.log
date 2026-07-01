@@ -1,0 +1,8 @@
+Jul 01, 2026 2:32:16 PM utils.LoggerUtils info
+INFO: Test Suite Started: GET API Cucumber Tests
+Jul 01, 2026 2:32:17 PM utils.LoggerUtils info
+INFO: Test Started: null
+Jul 01, 2026 2:32:21 PM utils.LoggerUtils info
+INFO: Test Passed: null
+Jul 01, 2026 2:32:21 PM utils.LoggerUtils info
+INFO: Test Suite Finished: GET API Cucumber Tests

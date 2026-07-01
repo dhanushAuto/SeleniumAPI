@@ -1,0 +1,6 @@
+Jul 01, 2026 1:22:12 PM utils.LoggerUtils info
+INFO: API Test Setup Complete
+Jul 01, 2026 1:22:12 PM utils.LoggerUtils info
+INFO: Testing: GET all user records
+Jul 01, 2026 1:22:16 PM utils.LoggerUtils info
+INFO: Response Status Code: 401

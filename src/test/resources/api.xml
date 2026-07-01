@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Test Suite" verbose="2" parallel="none" thread-count="1">
+
+    <parameter name="config.file" value="src/test/resources/config.properties"/>
+
+    <test name="GET API Cucumber Tests">
+        <classes>
+            <class name="runners.ApiGetRequestRunner"/>
+        </classes>
+    </test>
+
+</suite>
+

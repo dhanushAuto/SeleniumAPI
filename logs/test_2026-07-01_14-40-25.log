@@ -1,0 +1,12 @@
+Jul 01, 2026 2:40:25 PM utils.LoggerUtils info
+INFO: Test Suite Started: GET API Cucumber Tests
+Jul 01, 2026 2:40:26 PM utils.LoggerUtils info
+INFO: Extent report will be generated at: C:\Users\Admin\eclipse-workspace\Selenium_API\target\extent-reports\extent-report-2026-07-01_14-40-25.html
+Jul 01, 2026 2:40:27 PM utils.LoggerUtils info
+INFO: Test Started: runScenario
+Jul 01, 2026 2:40:31 PM utils.LoggerUtils info
+INFO: Test Passed: runScenario
+Jul 01, 2026 2:40:31 PM utils.LoggerUtils info
+INFO: Test Suite Finished: GET API Cucumber Tests
+Jul 01, 2026 2:40:31 PM utils.LoggerUtils info
+INFO: Extent report flushed
